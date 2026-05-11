@@ -7,7 +7,7 @@
 import java.util.Scanner;
 import java.util.Random;
 
-public class {
+public class HighLowGame {
 	public static void main(String args[]) {
 
 		Scanner ip = new Scanner(System.in);

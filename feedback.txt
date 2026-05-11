@@ -1,0 +1,22 @@
+K(30%): 95
+I(30%): 86
+C(10%): 100
+A(30%): 90
+91.3%
+
+Don't use a == true.  It is already a boolean.
+Your range check fails when the word is too short or begins with a non number. Substring breaks when indexes are not valid.
+if (mid % 1 == 0) {
+    evenLow = (int) mid;
+    evenHigh = (int) mid;
+}
+// If midpoint is decimal → two "even" values
+else {
+    evenLow = (int) Math.floor(mid);
+    evenHigh = (int) Math.ceil(mid);
+}
+If statement is unneeded, ceil and floor will be the same if it was evenly divisible.
+Input validation need to be together, if they are one after another, someone can get through the first check then fail the second on the reask.
+If you're rewriting the same lines of code a lot, you should be using a function (your menu)
+No reason to check number <= max1 since your random number can't be larger than it.
+Otherwise good work Tom.
